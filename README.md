@@ -1,3 +1,5 @@
+> **2026-11-26:** Live TempleAnyone comparison explorer. This is distinct from the philo-explorer prototype. The current UI provides source-based reading questions, not AI debate; percentage confidence displays are retired. Build with npm run build:prod; tests: CI=true npm test -- --watchAll=false --runInBand. Install the existing lockfile with npm ci --ignore-scripts --legacy-peer-deps. Historical feature descriptions below are not release evidence. See [WEB_INTEGRATION_2026-11-26.md](WEB_INTEGRATION_2026-11-26.md).
+
 # Philosophy & Religion Explorer
 
 An interactive educational web application that allows users to explore, compare, and understand 29 major philosophical and religious traditions from across human history. The application provides comprehensive analysis across four fundamental dimensions: Metaphysics (nature of reality), Epistemology (sources of knowledge), Ethics (moral principles), and Liberation/Salvation (ultimate goals and paths).

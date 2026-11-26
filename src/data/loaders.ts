@@ -24,25 +24,20 @@ export const loadSources = (): Record<string, SourceLink[]> => {
 };
 
 // Helper function to get source links for a specific text
-export const getSourceLinks = (textName: string): SourceLink[] => {
-  const sources = loadSources();
-  
-  // Exact match first
-  if (sources[textName]) {
-    return sources[textName];
-  }
-  
-  // Partial match for flexibility
-  const normalizedSearch = textName.toLowerCase().replace(/[^\w\s]/g, '');
-  for (const [key, links] of Object.entries(sources)) {
-    if (key.toLowerCase().replace(/[^\w\s]/g, '').includes(normalizedSearch) ||
-        normalizedSearch.includes(key.toLowerCase().replace(/[^\w\s]/g, ''))) {
-      return links;
-    }
-  }
-  
-  return [];
+export const resolveSourceLinks = (textName: string, catalog: Record<string, SourceLink[]>): SourceLink[] => {
+  const normalize = (name: string) => name.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const query = normalize(textName);
+  if (!query) return [];
+  if (catalog[textName]) return catalog[textName];
+  const entries = Object.entries(catalog);
+  const exact = entries.filter(([key]) => normalize(key) === query);
+  if (exact.length === 1) return exact[0][1];
+  if (exact.length > 1) return [];
+  const related = entries.filter(([key]) => normalize(key).includes(query) || query.includes(normalize(key)));
+  // Ambiguity is a missing mapping to review, not permission to pick the first text.
+  return related.length === 1 ? related[0][1] : [];
 };
+export const getSourceLinks = (textName: string): SourceLink[] => resolveSourceLinks(textName, loadSources());
 
 // Function to get tradition by ID
 export const getTraditionById = (id: string): Tradition | undefined => {

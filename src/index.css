@@ -28,3 +28,10 @@ code {
   0%, 100% { box-shadow: 0 0 5px rgba(75, 144, 226, 0.3); }
   50% { box-shadow: 0 0 20px rgba(75, 144, 226, 0.8), 0 0 30px rgba(75, 144, 226, 0.6); }
 }
+.skip-link { position:absolute; left:1rem; top:-5rem; z-index:2000; background:white; color:#111; padding:1rem; }
+.skip-link:focus { top:1rem; }
+a:focus-visible, button:focus-visible { outline:3px solid currentColor; outline-offset:3px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior:auto !important; animation:none !important; transition:none !important; } }
+
+.explorer-tab { appearance:none; border:0; border-bottom:3px solid transparent; background:transparent; color:inherit; font:inherit; padding:1rem 1.25rem; cursor:pointer; min-height:48px; }
+.explorer-tab[aria-selected="true"] { border-bottom-color:currentColor; font-weight:700; }

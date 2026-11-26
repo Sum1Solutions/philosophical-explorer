@@ -17,25 +17,21 @@ import {
   CardActions
 } from '@mui/material';
 import { Add, Clear, Compare, Info } from '@mui/icons-material';
-import { Tradition, FilterCategory, UserProfile } from '../types';
+import { Tradition, FilterCategory } from '../types';
 import { traditions } from '../data/traditions';
 import TraditionDetailView from './TraditionDetailView';
-import PerspectiveSelector from './PerspectiveSelector';
+
 
 interface TraditionSelectorProps {
   selectedTraditions: string[];
   onSelectionChange: (traditionIds: string[]) => void;
   onCompare: () => void;
-  userProfile: UserProfile;
-  onProfileUpdate: (profile: UserProfile) => void;
 }
 
 const TraditionSelector: React.FC<TraditionSelectorProps> = ({
   selectedTraditions,
   onSelectionChange,
-  onCompare,
-  userProfile,
-  onProfileUpdate
+  onCompare
 }) => {
   const [searchTerm, setSearchTerm] = useState('');
   const [categoryFilter, setCategoryFilter] = useState<FilterCategory>('all');
@@ -58,23 +54,6 @@ const TraditionSelector: React.FC<TraditionSelectorProps> = ({
     { value: 'name', label: 'By Name (A-Z)' },
     { value: 'category', label: 'By Type (Religion/Philosophy)' }
   ];
-
-  // Function to parse origin date for sorting
-  const parseOriginYear = (originStr: string): number => {
-    const str = originStr.toLowerCase();
-    if (str.includes('bce')) {
-      const match = str.match(/(\d+)/);
-      return match ? -parseInt(match[1]) : -3000;
-    }
-    if (str.includes('ce') || str.includes('century')) {
-      const match = str.match(/(\d+)/);
-      return match ? parseInt(match[1]) : 2000;
-    }
-    if (str.includes('prehistoric')) {
-      return -3000;
-    }
-    return 2000;
-  };
 
   const filteredTraditions = traditions.filter(tradition => {
     const matchesSearch = tradition.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
@@ -106,7 +85,7 @@ const TraditionSelector: React.FC<TraditionSelectorProps> = ({
   }).sort((a, b) => {
     switch (sortBy) {
       case 'date':
-        return parseOriginYear(a.originDate) - parseOriginYear(b.originDate);
+        return (a.firstYear ?? Infinity) - (b.firstYear ?? Infinity);
       case 'name':
         return a.name.localeCompare(b.name);
       case 'category':
@@ -426,9 +405,9 @@ const TraditionSelector: React.FC<TraditionSelectorProps> = ({
                 </Typography>
                 <Box sx={{ mt: 1, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                   <Chip 
-                    label={`${(tradition.confidence * 100).toFixed(0)}% confidence`}
+                    label="Editorial summary"
                     size="small"
-                    color={tradition.confidence > 0.9 ? 'success' : 'warning'}
+                    color="default"
                   />
                   <Info color="action" fontSize="small" />
                 </Box>
@@ -559,11 +538,7 @@ const TraditionSelector: React.FC<TraditionSelectorProps> = ({
       </Paper>
 
       {/* Perspective Selector - Positioned below main content as separate section */}
-      <PerspectiveSelector
-        userProfile={userProfile}
-        onProfileUpdate={onProfileUpdate}
-        selectedTraditions={selectedTraditions}
-      />
+
     </>
   );
 };

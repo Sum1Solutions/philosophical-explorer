@@ -29,7 +29,7 @@ import {
 } from '@mui/icons-material';
 import { Tradition } from '../types';
 import { getSourceLinks } from '../data/sources';
-import { getAdherentsComparison, getOriginComparison, getConfidenceComparison } from '../utils/comparative';
+import { getAdherentsComparison, getOriginComparison } from '../utils/comparative';
 import { getTooltipContent } from '../utils/philosophicalTopics';
 
 interface TraditionDetailViewProps {
@@ -377,68 +377,7 @@ const TraditionDetailView: React.FC<TraditionDetailViewProps> = ({
               </Tooltip>
             </Box>
             
-            <Tooltip 
-              title={
-                <Box sx={{ p: 1, maxWidth: 320 }}>
-                  <Typography variant="subtitle2" sx={{ mb: 1 }}>
-                    Information Quality Score
-                  </Typography>
-                  <Typography variant="body2" sx={{ mb: 2 }}>
-                    {getConfidenceComparison(tradition).comparison}
-                  </Typography>
-                  
-                  <Typography variant="caption" sx={{ fontWeight: 'bold', display: 'block', mb: 1 }}>
-                    📊 Confidence Scale:
-                  </Typography>
-                  <Typography variant="caption" sx={{ display: 'block', color: '#4caf50' }}>
-                    • 95-100%: Extremely well-documented (Christianity, Islam)
-                  </Typography>
-                  <Typography variant="caption" sx={{ display: 'block', color: '#4caf50' }}>
-                    • 85-94%: Well-documented with minor uncertainties
-                  </Typography>
-                  <Typography variant="caption" sx={{ display: 'block', color: '#ff9800' }}>
-                    • 70-84%: Good sources but some gaps/debates
-                  </Typography>
-                  <Typography variant="caption" sx={{ display: 'block', color: '#f44336' }}>
-                    • Below 70%: Limited sources or scholarly disagreement
-                  </Typography>
-                  
-                  <Typography variant="caption" sx={{ mt: 2, display: 'block' }}>
-                    {getConfidenceComparison(tradition).details}
-                  </Typography>
-                  <Typography variant="caption" sx={{ mt: 1, display: 'block', fontWeight: 'bold' }}>
-                    💡 Based on: scholarly consensus, primary source availability, historical documentation
-                  </Typography>
-                </Box>
-              }
-              arrow
-              placement="top"
-              componentsProps={{
-                tooltip: {
-                  sx: {
-                    bgcolor: 'grey.900',
-                    color: 'white',
-                    maxWidth: 320,
-                    '& .MuiTooltip-arrow': {
-                      color: 'grey.900'
-                    }
-                  }
-                }
-              }}
-            >
-              <Chip 
-                label={`Confidence: ${(tradition.confidence * 100).toFixed(0)}%`}
-                color={tradition.confidence > 0.9 ? 'success' : 'warning'}
-                size="small"
-                clickable
-                sx={{
-                  '&:hover': { 
-                    backgroundColor: tradition.confidence > 0.9 ? 'success.dark' : 'warning.dark',
-                    color: 'white'
-                  }
-                }}
-              />
-            </Tooltip>
+            <Tooltip title="An editorial summary, not a calibrated accuracy score. Check the listed sources and their context."><Chip label="Editorial summary" size="small" /></Tooltip>
           </Box>
           
           <Typography variant="body2" color="text.secondary">

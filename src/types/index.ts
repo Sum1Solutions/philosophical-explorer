@@ -22,6 +22,7 @@ export interface Tradition {
   primaryTexts: (string | { title: string; url?: string; description?: string })[];
   adherents: string;
   originDate: string;
+  firstYear?: number; // Existing catalog placement, not a verified founding date.
   keyFigures: string[];
   
   // Validation metadata

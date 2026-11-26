@@ -171,9 +171,9 @@ const ComparisonMatrix: React.FC<ComparisonMatrixProps> = ({
                     </Typography>
                     <Box sx={{ mt: 1 }}>
                       <Chip 
-                        label={`Confidence: ${(tradition.confidence * 100).toFixed(0)}%`}
+                        label="Editorial summary"
                         size="small"
-                        color={tradition.confidence > 0.9 ? 'success' : 'warning'}
+                        color="default"
                       />
                     </Box>
                   </Box>
@@ -256,7 +256,7 @@ const CitationChip: React.FC<{ citation: Citation }> = ({ citation }) => (
       label={citation.source}
       size="small"
       variant="outlined"
-      color={citation.confidence === 'high' ? 'success' : citation.confidence === 'medium' ? 'warning' : 'error'}
+      color="default"
       sx={{ mr: 0.5, mb: 0.5 }}
     />
   </Tooltip>
