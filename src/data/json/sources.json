@@ -8,9 +8,9 @@
     },
     {
       "name": "Quran - Sahih International Translation",
-      "url": "https://archive.org/details/QuranSahihInternational",
+      "url": "https://quran.com/",
       "description": "Popular modern English translation",
-      "source": "archive.org",
+      "source": "quran.com",
       "language": "English",
       "translation": "Sahih International"
     }
@@ -24,9 +24,9 @@
     },
     {
       "name": "Sahih Bukhari (Complete)",
-      "url": "https://archive.org/details/SahihBukhariEnglishTranslation",
+      "url": "https://sunnah.com/bukhari",
       "description": "Most authentic Hadith collection",
-      "source": "archive.org",
+      "source": "sunnah.com",
       "language": "English"
     }
   ],
@@ -57,17 +57,17 @@
   "Qiyās (Analogy)": [
     {
       "name": "Principles of Islamic Jurisprudence",
-      "url": "https://archive.org/details/PrinciplesOfIslamicJurisprudence",
+      "url": "https://en.wikipedia.org/wiki/Qiyas",
       "description": "Classical methodology of Islamic legal reasoning",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Bible (Old & New Testament)": [
     {
       "name": "King James Bible (1769)",
-      "url": "https://archive.org/details/bible-kjv",
+      "url": "https://en.wikisource.org/wiki/Bible_(King_James)",
       "description": "Classic English translation",
-      "source": "archive.org",
+      "source": "wikisource",
       "language": "English",
       "translation": "King James Version"
     },
@@ -113,40 +113,40 @@
   "Upaniṣads": [
     {
       "name": "The Upanishads (Max Müller translation)",
-      "url": "https://archive.org/details/upanishads00ml",
+      "url": "https://en.wikipedia.org/wiki/Upanishads",
       "description": "Classic 19th century translation",
-      "source": "archive.org",
+      "source": "wikipedia",
       "language": "English",
       "translation": "Max Müller"
     },
     {
       "name": "Principal Upanishads",
-      "url": "https://en.wikisource.org/wiki/The_Upanishads",
+      "url": "https://sacred-texts.com/hin/upan/index.htm",
       "description": "Various Upanishads with Sanskrit and English",
-      "source": "wikisource"
+      "source": "sacred-texts.com"
     }
   ],
   "Bhagavad Gītā": [
     {
       "name": "Bhagavad Gita (Paramahansa Yogananda)",
-      "url": "https://archive.org/details/BhagavadGitaAsItIs",
+      "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita",
       "description": "Popular modern commentary",
-      "source": "archive.org",
+      "source": "wikipedia",
       "language": "English"
     },
     {
       "name": "Bhagavad Gita - Sanskrit with translation",
-      "url": "https://en.wikisource.org/wiki/Bhagavad-Gita",
+      "url": "https://sacred-texts.com/hin/gita/index.htm",
       "description": "Multiple translations available",
-      "source": "wikisource"
+      "source": "sacred-texts.com"
     }
   ],
   "Vedas": [
     {
       "name": "Rig Veda (Ralph T.H. Griffith translation)",
-      "url": "https://archive.org/details/rigveda00grif",
+      "url": "https://sacred-texts.com/hin/rigveda/index.htm",
       "description": "Complete Rig Veda in English",
-      "source": "archive.org",
+      "source": "sacred-texts.com",
       "language": "English",
       "translation": "Griffith"
     }
@@ -162,33 +162,33 @@
   "Smriti (Traditional texts)": [
     {
       "name": "Hindu Smriti Literature",
-      "url": "https://archive.org/details/HinduSmritiTexts",
+      "url": "https://en.wikipedia.org/wiki/Smriti",
       "description": "Traditional Hindu law and ethical texts",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Direct experience": [
     {
       "name": "Yoga and Meditation Texts",
-      "url": "https://archive.org/details/YogaAndMeditation",
+      "url": "https://sacred-texts.com/hin/yogasutr.htm",
       "description": "Classical texts on Hindu spiritual practices",
-      "source": "archive.org"
+      "source": "sacred-texts.com"
     }
   ],
   "Tanakh (Hebrew Bible)": [
     {
       "name": "Hebrew Bible (Masoretic Text)",
-      "url": "https://en.wikisource.org/wiki/Hebrew_Bible",
+      "url": "https://www.sefaria.org/texts/Tanakh",
       "description": "Hebrew text with various English translations",
-      "source": "wikisource"
+      "source": "sefaria.org"
     }
   ],
   "Talmud": [
     {
       "name": "Babylonian Talmud (English translation)",
-      "url": "https://archive.org/details/BabylonianTalmudEnglish",
+      "url": "https://www.sefaria.org/texts/Talmud",
       "description": "Complete Talmud in English",
-      "source": "archive.org",
+      "source": "sefaria.org",
       "language": "English"
     }
   ],
@@ -201,9 +201,9 @@
     },
     {
       "name": "Buddhist Texts (Sacred Books of the East)",
-      "url": "https://archive.org/details/sacredbooksofeas10ml",
+      "url": "https://suttacentral.net/",
       "description": "Classic translations of Buddhist texts",
-      "source": "archive.org"
+      "source": "suttacentral.net"
     }
   ],
   "Buddha's teachings (Dhamma)": [
@@ -217,9 +217,9 @@
   "Direct insight (Vipassanā)": [
     {
       "name": "Buddhist Meditation Texts",
-      "url": "https://archive.org/details/BuddhistMeditationTexts",
+      "url": "https://www.accesstoinsight.org/ptf/dhamma/sacca/sacca4/samma-sati/index.html",
       "description": "Classical meditation manuals",
-      "source": "archive.org"
+      "source": "accesstoinsight.org"
     }
   ],
   "Mindful observation": [
@@ -233,9 +233,9 @@
   "Guru Granth Sahib": [
     {
       "name": "Guru Granth Sahib (English translation)",
-      "url": "https://archive.org/details/GuruGranthSahibEnglish",
+      "url": "https://sacred-texts.com/skh/index.htm",
       "description": "Complete Sikh scripture in English",
-      "source": "archive.org",
+      "source": "sacred-texts.com",
       "language": "English"
     }
   ],
@@ -258,9 +258,9 @@
   "Zhuangzi": [
     {
       "name": "The Chuang Tzu (James Legge)",
-      "url": "https://archive.org/details/sacredbooksofeas39ml",
+      "url": "https://ctext.org/zhuangzi",
       "description": "Classic translation of Zhuangzi",
-      "source": "archive.org",
+      "source": "ctext.org",
       "language": "English",
       "translation": "James Legge"
     }
@@ -268,27 +268,27 @@
   "Being and Nothingness": [
     {
       "name": "Being and Nothingness (Sartre)",
-      "url": "https://archive.org/details/being-and-nothingness",
+      "url": "https://en.wikipedia.org/wiki/Being_and_Nothingness",
       "description": "Foundational existentialist work",
-      "source": "archive.org",
+      "source": "wikipedia",
       "language": "English"
     }
   ],
   "The Stranger": [
     {
       "name": "The Stranger (Albert Camus)",
-      "url": "https://archive.org/details/TheStranger_201606",
+      "url": "https://en.wikipedia.org/wiki/The_Stranger_(Camus_novel)",
       "description": "Existentialist novel",
-      "source": "archive.org",
+      "source": "wikipedia",
       "language": "English"
     }
   ],
   "Meditations": [
     {
       "name": "Meditations of Marcus Aurelius",
-      "url": "https://en.wikisource.org/wiki/The_Meditations_of_Marcus_Aurelius",
+      "url": "https://www.gutenberg.org/ebooks/2680",
       "description": "Stoic emperor's personal reflections",
-      "source": "wikisource",
+      "source": "Project Gutenberg",
       "language": "English"
     },
     {
@@ -303,9 +303,9 @@
   "Discourses": [
     {
       "name": "Discourses of Epictetus",
-      "url": "https://en.wikisource.org/wiki/Discourses_of_Epictetus",
+      "url": "https://www.gutenberg.org/ebooks/45109",
       "description": "Stoic teachings compiled by Arrian",
-      "source": "wikisource",
+      "source": "Project Gutenberg",
       "language": "English"
     }
   ],
@@ -339,9 +339,9 @@
   "Principles of Morals and Legislation": [
     {
       "name": "An Introduction to the Principles of Morals and Legislation",
-      "url": "https://archive.org/details/AnIntroductionToThePrinciplesOfMoralsAndLegislation",
+      "url": "https://www.gutenberg.org/ebooks/58485",
       "description": "Bentham's utilitarian philosophy",
-      "source": "archive.org",
+      "source": "Project Gutenberg",
       "language": "English"
     }
   ],
@@ -375,9 +375,9 @@
   "Of Grammatology": [
     {
       "name": "Of Grammatology (Derrida)",
-      "url": "https://archive.org/details/DeridaJacques.OfGrammatology",
+      "url": "https://en.wikipedia.org/wiki/Of_Grammatology",
       "description": "Deconstructionist philosophy",
-      "source": "archive.org",
+      "source": "wikipedia",
       "language": "English"
     }
   ],
@@ -390,9 +390,9 @@
     },
     {
       "name": "Four Noble Truths - Study Guide",
-      "url": "https://www.buddhanet.net/4noble.htm",
+      "url": "https://en.wikipedia.org/wiki/Four_Noble_Truths",
       "description": "Comprehensive explanation of the Four Noble Truths",
-      "source": "other"
+      "source": "wikipedia"
     }
   ],
   "Noble Eightfold Path": [
@@ -406,79 +406,79 @@
   "Three Jewels (Buddha, Dhamma, Sangha)": [
     {
       "name": "Going for Refuge - The Three Jewels",
-      "url": "https://accesstoinsight.org/lib/authors/bodhi/refuge.html",
+      "url": "https://www.accesstoinsight.org/lib/authors/bodhi/wheel282.html",
       "description": "Explanation of taking refuge in Buddha, Dhamma, Sangha",
-      "source": "other"
+      "source": "accesstoinsight.org"
     }
   ],
   "Five Pillars": [
     {
       "name": "The Five Pillars of Islam",
-      "url": "https://archive.org/details/FivePillarsOfIslam",
+      "url": "https://en.wikipedia.org/wiki/Five_Pillars_of_Islam",
       "description": "Comprehensive explanation of Islamic fundamental practices",
-      "source": "archive.org"
+      "source": "wikipedia"
     },
     {
       "name": "Pillars of Islam - Scholarly Overview",
-      "url": "https://www.islamic-awareness.org/pillars",
+      "url": "https://en.wikipedia.org/wiki/Five_Pillars_of_Islam",
       "description": "Academic treatment of the Five Pillars",
-      "source": "other"
+      "source": "wikipedia"
     }
   ],
   "Shahādah (Declaration of Faith)": [
     {
       "name": "The Shahada - Islamic Creed",
-      "url": "https://archive.org/details/IslamicCreedShahada",
+      "url": "https://en.wikipedia.org/wiki/Shahada",
       "description": "Detailed explanation of the Islamic declaration of faith",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Ṣalāh (Prayer)": [
     {
       "name": "Islamic Prayer - Complete Guide",
-      "url": "https://archive.org/details/IslamicPrayerGuide",
+      "url": "https://en.wikipedia.org/wiki/Salah",
       "description": "Comprehensive guide to Islamic prayer practices",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Zakāh (Almsgiving)": [
     {
       "name": "Zakat in Islam - Charity System",
-      "url": "https://archive.org/details/ZakatInIslam",
+      "url": "https://en.wikipedia.org/wiki/Zakat",
       "description": "Islamic wealth redistribution and charity system",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Ṣawm (Fasting)": [
     {
       "name": "Ramadan and Islamic Fasting",
-      "url": "https://archive.org/details/IslamicFastingRamadan",
+      "url": "https://en.wikipedia.org/wiki/Sawm",
       "description": "Spiritual and practical aspects of Islamic fasting",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Ḥajj (Pilgrimage)": [
     {
       "name": "Hajj Pilgrimage - Spiritual Journey",
-      "url": "https://archive.org/details/HajjPilgrimageIslam",
+      "url": "https://en.wikipedia.org/wiki/Hajj",
       "description": "Complete guide to the Islamic pilgrimage to Mecca",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Sharī'ah law": [
     {
       "name": "Introduction to Islamic Law",
-      "url": "https://archive.org/details/IntroductionToIslamicLaw",
+      "url": "https://en.wikipedia.org/wiki/Sharia",
       "description": "Comprehensive overview of Islamic jurisprudence",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Akhlāq (Character development)": [
     {
       "name": "Islamic Ethics and Moral Development",
-      "url": "https://archive.org/details/IslamicEthicsAkhlaq",
+      "url": "https://en.wikipedia.org/wiki/Akhlaq",
       "description": "Character development in Islamic tradition",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Ten Commandments": [
@@ -490,9 +490,9 @@
     },
     {
       "name": "Ten Commandments Study",
-      "url": "https://archive.org/details/TenCommandmentsStudy",
+      "url": "https://en.wikisource.org/wiki/Bible_(King_James)/Exodus#Chapter_20",
       "description": "Historical and theological analysis",
-      "source": "archive.org"
+      "source": "wikisource"
     }
   ],
   "Beatitudes": [
@@ -506,9 +506,9 @@
   "Trinity": [
     {
       "name": "Early Church Councils on Trinity",
-      "url": "https://archive.org/details/EarlyChurchCouncilsTrinity",
+      "url": "https://en.wikipedia.org/wiki/Trinity",
       "description": "Historical development of Trinitarian doctrine",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Salvation by Grace": [
@@ -522,121 +522,121 @@
   "Four Puruṣārthas (Life Goals)": [
     {
       "name": "The Four Goals of Human Life",
-      "url": "https://archive.org/details/FourPurusharthasHindu",
+      "url": "https://en.wikipedia.org/wiki/Puru%E1%B9%A3%C4%81rtha",
       "description": "Dharma, Artha, Kama, Moksha explained",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Dharma (Righteous Living)": [
     {
       "name": "Concept of Dharma in Hinduism",
-      "url": "https://archive.org/details/DharmaHinduism",
+      "url": "https://en.wikipedia.org/wiki/Dharma",
       "description": "Comprehensive study of dharmic principles",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Karma and Reincarnation": [
     {
       "name": "Law of Karma and Rebirth",
-      "url": "https://archive.org/details/KarmaReincarnationHindu",
+      "url": "https://en.wikipedia.org/wiki/Karma",
       "description": "Hindu understanding of action and consequence",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Mokṣa (Liberation)": [
     {
       "name": "Paths to Liberation - Hindu Moksha",
-      "url": "https://archive.org/details/MokshaLiberation",
+      "url": "https://en.wikipedia.org/wiki/Moksha",
       "description": "Various paths to spiritual liberation in Hinduism",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Shema": [
     {
       "name": "Shema Yisrael - Central Prayer",
-      "url": "https://en.wikisource.org/wiki/Shema_Yisrael",
+      "url": "https://www.sefaria.org/Deuteronomy.6.4-9",
       "description": "Central Jewish declaration of faith",
-      "source": "wikisource"
+      "source": "sefaria.org"
     }
   ],
   "613 Mitzvot": [
     {
       "name": "Complete List of 613 Commandments",
-      "url": "https://archive.org/details/613MitzvotJewish",
+      "url": "https://en.wikipedia.org/wiki/613_commandments",
       "description": "All biblical commandments in Jewish tradition",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Tikkun Olam (Repairing the World)": [
     {
       "name": "Tikkun Olam - Jewish Social Justice",
-      "url": "https://archive.org/details/TikkunOlamJewish",
+      "url": "https://en.wikipedia.org/wiki/Tikkun_olam",
       "description": "Jewish concept of social repair and justice",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Four Cardinal Virtues": [
     {
       "name": "Stoic Virtues - Wisdom, Justice, Courage, Temperance",
-      "url": "https://archive.org/details/StoicVirtuesCardinal",
+      "url": "https://plato.stanford.edu/entries/stoicism/",
       "description": "Classical presentation of the four cardinal virtues",
-      "source": "archive.org"
+      "source": "Stanford Encyclopedia of Philosophy"
     }
   ],
   "Dichotomy of Control": [
     {
       "name": "Epictetus on What Is Up to Us",
-      "url": "https://en.wikisource.org/wiki/Discourses_of_Epictetus/Book_I/Chapter_1",
+      "url": "https://classics.mit.edu/Epictetus/epicench.html",
       "description": "Fundamental Stoic principle of control",
-      "source": "wikisource"
+      "source": "MIT Classics"
     }
   ],
   "Wu Wei (Non-Action)": [
     {
       "name": "Wu Wei - Effortless Action",
-      "url": "https://archive.org/details/WuWeiDaoism",
+      "url": "https://en.wikipedia.org/wiki/Wu_wei",
       "description": "Central Daoist principle of natural action",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Yin Yang": [
     {
       "name": "Yin Yang - Complementary Forces",
-      "url": "https://archive.org/details/YinYangPhilosophy",
+      "url": "https://en.wikipedia.org/wiki/Yin_and_yang",
       "description": "Daoist understanding of complementary opposites",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Authenticity": [
     {
       "name": "Existentialist Authenticity",
-      "url": "https://archive.org/details/ExistentialistAuthenticity",
+      "url": "https://plato.stanford.edu/entries/authenticity/",
       "description": "Being true to one's own existence and values",
-      "source": "archive.org"
+      "source": "Stanford Encyclopedia of Philosophy"
     }
   ],
   "Absurdism": [
     {
       "name": "Camus - The Absurd",
-      "url": "https://archive.org/details/CamusAbsurd",
+      "url": "https://plato.stanford.edu/entries/camus/",
       "description": "Confronting the meaningless universe",
-      "source": "archive.org"
+      "source": "Stanford Encyclopedia of Philosophy"
     }
   ],
   "Greatest Happiness Principle": [
     {
       "name": "Bentham - Principle of Utility",
-      "url": "https://archive.org/details/BenthamUtilityPrinciple",
+      "url": "https://plato.stanford.edu/entries/bentham/",
       "description": "Foundation of utilitarian ethics",
-      "source": "archive.org"
+      "source": "Stanford Encyclopedia of Philosophy"
     }
   ],
   "Hedonic Calculus": [
     {
       "name": "Bentham - Felicific Calculus",
-      "url": "https://archive.org/details/HedonicCalculusBentham",
+      "url": "https://en.wikipedia.org/wiki/Felicific_calculus",
       "description": "Method for calculating pleasure and pain",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ],
   "Scripture": [
@@ -658,9 +658,9 @@
   "Scientific method": [
     {
       "name": "Internet Archive - Science Collection",
-      "url": "https://archive.org/details/science",
+      "url": "https://en.wikipedia.org/wiki/Scientific_method",
       "description": "Open access scientific literature",
-      "source": "archive.org"
+      "source": "wikipedia"
     }
   ]
 }
